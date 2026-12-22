@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Зорилтот хуримтлалын хүүний тооцоолуур</title>
+<meta name="claude:search" content="Ард Кредитийн Зорилтот хуримтлалын хүүг дүрмийн дагуу бодох тооцоолуур. Үндсэн дүн, зорилтот хугацаа, цуцалсан хоногоо оруулахад амласан хугацааны матрицын хүү болон хугацаанаас хэтэрсэн хоногийн торгуулийн хүүг тусад нь бодож, нийт олгох хүүг цагийн шугамаар харуулна. Хар хөх суурьтай, ногоон ба улбар шар хэсэгтэй хүүний хуваарь.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070A11;--pan:#101822;--pan2:#172230;--line:#223041;--ink:#F2F5F8;--mut:#93A1AE;--soft:#C3CDD6;--grn:#2FC48F;--grnD:#0F2D26;--org:#F0A030;--orgD:#2E2212;--warn:#F4C542}
+*{box-sizing:border-box;min-width:0}
+html{overflow-x:clip}
+body{margin:0;background:var(--bg) radial-gradient(circle at 88% 0%,#14222F 0%,#0A111A 32%,var(--bg) 62%) no-repeat;color:var(--ink);font:16px/1.55 Inter,Arial,sans-serif;overflow-x:clip;min-height:100vh}
+h1,h2,h3{font-family:Manrope,Arial,sans-serif;margin:0;line-height:1.1}
+.wrap{max-width:1240px;margin:0 auto;padding:32px 20px 56px;position:relative}
+.pan{background:rgba(16,24,34,.9);border:1px solid var(--line);border-radius:22px;padding:24px}
+input,select,button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--grn);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="bgx"><svg class="globe" viewBox="0 0 700 700" aria-hidden="true" fill="none" stroke="#8FA3B5" stroke-width="1.2" stroke-opacity=".3"><circle cx="350" cy="350" r="340"/><ellipse cx="350" cy="350" rx="41" ry="340"/><ellipse cx="350" cy="350" rx="129" ry="340"/><ellipse cx="350" cy="350" rx="211" ry="340"/><ellipse cx="350" cy="350" rx="289" ry="340"/><ellipse cx="350" cy="56" rx="170" ry="31"/><ellipse cx="350" cy="155" rx="279" ry="50"/><ellipse cx="350" cy="279" rx="333" ry="60"/><ellipse cx="350" cy="421" rx="333" ry="60"/><ellipse cx="350" cy="545" rx="279" ry="50"/><ellipse cx="350" cy="644" rx="170" ry="31"/></svg></div>
+<style>
+.bgx{position:absolute;inset:0 0 auto 0;height:760px;overflow:hidden;pointer-events:none;z-index:0}
+.globe{position:absolute;right:-180px;top:-220px;width:720px;height:720px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:20px 28px;margin-bottom:24px;position:relative;z-index:1}
+.logo{width:170px;height:auto}
+.hd{width:2px;align-self:stretch;background:var(--line)}
+.ht{flex:1 1 360px}
+.ht h1{font-size:clamp(22px,3vw,34px);font-weight:800;text-transform:uppercase}
+.ht p{margin:6px 0 0;color:var(--mut)}
+.kpi{display:flex;background:rgba(16,24,34,.9);border:1px solid var(--line);border-radius:18px}
+.kpi div{padding:12px 20px;border-left:1px solid var(--line)}.kpi div:first-child{border:0}
+.kpi span{display:block;font-size:13px;color:var(--mut)}.kpi b{font-family:Manrope,Arial,sans-serif;font-size:20px}
+@media(max-width:700px){.hd{display:none}.kpi{width:100%}.kpi div{flex:1;padding:10px 12px}}
+</style>
+<div class="wrap">
+<header>
+<img class="logo" alt="Ард Кредит" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAAB9CAYAAACmosSLAAAoVElEQVR4Xu3dB7QsXVbQ8T1GRAmKyCCMYlZEkSAqyZHkqARJAwLCCDg6JAEJEpQkDKAOShAUDASJgigSFIkimUFFBFRAVBAkOAZQQP1cvze115yvprq7+lRVd3Xf/V+r173v3e7qCufsvc9O5wmPPfZYFEVRFEXyc+pWFEVRFC2lGIqiKIpSDEVRFMVhasVQFEVR1IqhKIqiqBVDURRFMZNyJRVFURSPoxRDURRFUYqhKIqiOEytGIqiKIpaMRRFURS1YiiKoihmUq6koiiK4nGUYiiKoihKMRRFURSHuZcVw8+th1yszL3MjaI4m1sf/KkQ/m9EPOHsq494gY7PFA+D/zdxmebLoTnTM/6KYpfcumJoJ+/4WuZM1P994Kn8vF0+reLSGEPtuDLephQGaivE4m64dcWQk/EXRzxaNYBQ9zo1UX9R8/7kFwy//J+7ecLFEoyhVAQ5VyiLX3LkoLc+p4oinnDDez4T/lsIcO6lQyuJopjLz4+In5375qLYE7esGFoI82dFxEtGxHOGeINJmauGtPzy36zAn4qIF4yIH4uIF42IZ0fEp+3p4RRX5ZdHxNtGxJOHFaiVgnFmDDFIjC8/rTKNp58e3ufnD0bEMyPiR656BUXRyb340t8uIp7ReQ+SH4+Ir4mIHxgm+BarkeJ2IPhfOSLeoOOUfzgiPrEUQ3Gr3LI/tD33p6/wAF4sIt58OM6p+ERx/4hbzUlgmML4yRhWUdwce1cMh86P/zaDgq8VEa+40p1/94h4YhPILh4uh7KP5mB8FsXNsnfF0E7OtojNMj8n3zusePdfqtN1UNwfrP5aORYPkj0rhvbc/D624CiHXxsRT135yYlXvNDKxyweFqVQiptmz4ohFUH6eXOyWSlk0Pxtmt/X4ncPmShj8jx6/c7FbWH8lYAvHiR7VgwJQTxeLcgYepGIeKsNnhqX1Zs1x817lELiFu5ZsZy2uK0oHhS3IOSmXEh4o4j4TRs9rdeJiN8yHHtJELK4XSrGUDxYbkExtCuHRCrhH9nwqf3KYdXQBrzbhn1FURR3y60oBu6kNsbwGyPi92z8VP7A4K5KKgXxYVHxheLBciuKofXvy0Z62khob8Fvi4g/2BxYq4PiYdH7zI3XSlIobpZbUQzIIPTLRsRrXOCO66D52qPU1XQn3dJ9K4qiOItbFHAqnV/hrKvsRxA6v4tSyNbe5Wa4f5Y+46WfL4qrcUuKwUTT8fL1Lni3XjriUawBbcPBmvQPg97nXJlsxU1zS4oBrxoRr3bhO/66Q1ps7tFQQeiHQaWrFg+WW1MMvzciftmFn5ZaCbEGuF+1+crDoHe1UBQ3zy0pBh1UKYZLk0FobqxyETwsliiHJZ8tiqtyS4rhd0XEy1/pbqmClr4KQehKRSyK4m65FcXwS4eg87V2nKMYBKEphUv5nm/l2WDOuVKmme7bVpSjVbSONaV4baE5/lwvc8dR7wrxlhvwHXqWc+59GUx3wtwJcm3ULbzSgpP48oj43oj4oxGP2mn08CoR8Rsi4rt7PtxBK5Scs+C3vam51OwOdigI3n5Oem3Wf2g8+I832oRojgClUDPdN38mmQp8rHHdzwxvJris3n5VxKPWJZ6J38WejGfXqTDNFq0/ERH/PiL+9fDzvwx/b7dtbavqW5zjnOu6Nw5d8/iZTVHuszvhFhSDiasC+Umd9/ynIuLvRsTXDa6o3lYaPkdBUQwpgLbEd6Qw/cnhi9RUfMogCM/lvw3txP/5zA/OuUYC3esXDoWA0nv9ToER2l8fEd8x+r62HiR/T0Hdrir8X67QdNKlmP9QxOMaHJ6D43l2XxoRXxkR/zIifuhIa23X8YLnfEFR3Au3oBheLuLRHgm9/NuI+KbBavynC3oscWWoofh7gyW6NQRZPp8XGFYM//PISuEUjvFfT72pobWq4fMC8PpU2SDJc3mJ4d8vOfxtvIp554j4zmHVMrVaaK3Q3Iwpv9e1WyXah/stIh4pnSU4nnP2eu+I+P6I+JKI+PyI+NaI+B+jg/+vykArHiq3oBieHBG/dcED+icR8W+Gz39xRLxlp8UN56KW4h8sOJ8eUlgSnqzxHtICnwtrmTB27wloFvvviIgXn3mAz4uIL5jpjml36LPS+H0R8fYR8eoRjxTyFvyaiEeK6+kR8RUR8bci4h9FPFpZwWplq+8uil2zd8XAIiWMe8/zPw+TnfVH+HxzRHzDAsXAYtYmgyBJ986WpEXN7+v8uZZ8rxjDuXDTSL09BotfLyq1G+7774yIVz73iyIerWwohR+Z+VnXl89aO3Urs55r7ME1P2V4cTP97YhHBoR7bdwUxYOjV+BeCj59aaq9fE1EfFvzYQFc1r6CNUK+B5/97YOCuRQEJwuWsOTS6YFCyW6hhGFbqCfri4tFnQghSSEssZa5aMQX5gQjXY9nbDc+q7kX7rm4lZB5ZnVkxfKZM1c7RXF37FkxOLfXjIiX6rzrXAJiCjJTkNkWrH0BUZO/BxY14fGNMwXfEqwSstqaxW8FwRo/ZflP4TPpksp7QdFYEdgNT2D3Ny852QFWNov7P8w4FuX81Ih4p4XuwjX5FRHxJwflP9dtVhR3xZ4VA9+2PkW9fNeQgTKGe4NFy0rtzTr5w4PwE8BsOZT62AtF0AZtCfTec7biyM865q+LiLeNiLcZgslr8YUR8dUzDvbrI+LPRcRbz6yDuDRiSb1YKY2D93vEeBA74sb7wSFzb4rxuGascKm6R4L2rtUz/xfDh9eeB8WF2bNi4NboXS2ARf+fDtxPAel3WGAhWzVwvVAMU+249zgxuI5MfisHrcvfZ0jf7Vl9HOLHB+HyHyfe0AaYxRA+aMg2m1McV2wD4+AjByPJWOZK+56Jrxq7BCnzv9bEgb5oSAFO5rgQix2z10lJIbzhaJOccxB05s441PBOLj+XUi/SM61mFJ5NFQRtVQHquL3HFl9gGcrCedbQpXZNpQBxBfd1SjDkfWJpUgqszb2Ov4dEGofGVWZkTZHPisH2no1SkAr+0RP1KsUNs9eJqW7BErcXeen/7MSHP3thPQLFwN11TAjuCZXBHxIRf3pwI61Nxhb+3ZEDe64fMyiF4vpQ1pmQ4PdjXQH8ncH254e0ZVgZ+rfi0eKO2KNikKUy3lLzHAxgaYenUg0N5jm+8EMI1ErpvCRL+zQpFlMnsAUsR/d93Dohx5h+U39hcMEV+6DNPJOxdywT7YUGJaC2BDoKfHATx2tXHnP6KhU7Zo+KQR+cHHw9qHRWqIRT1/dZPV/QQDH0pr3eE4KP7vlUJhJFbbXyEQufa7E+lHgKdIHoQ7EB6c1ckE8bToGL9tMj4m8OhkDbPqXtiVXcKKcE56UxwAQms8V1DxrFfd/wwVNN0DTXE6TuhWtErUWv3/8ccrWwx8Cee2i1cIg/FfEok6vYFxR6W1WfuxSO0ZJEskKi99gHNP92jN76mmKH7E0xsL6XpAlKnVPUNhfBNhW6vSgM01xPw7VLcUrZXQPV5JmqOEb2l7qAYt9kw8Ixxvf7RTyq7zD2uGAFm2WgtRxSKkmb6JD1Oa3ryu9pYPlplZK9t9oq+HRTTWVUjuWZ5otjrunmOmZAXsK4nM3Uzb0magt0Uu1Fa2159OegR46BT8j3oKfPJwxtnrck22ePffjXRpqjQP4U4jDvOgiVrfDMrRC5sRQzEg784QSR7xfbuFR7jWRXk/wIxhKBz+Jvu8mma0j2nQwy6dlwj60UTnXo9XnJI45NuGtUqDDzZYZ2NI6r55dnJfhtDGlXo7W6/3/OkFHo7z4vXpjV+s7Z//sOyR+OqaeXivn/PqSoS1PXSZfhl9eSaeXZit6/c7XkGGJv+TfnlEomuxy7P353rlq5T6FoltuU0vzaiYzF8Wpf2rixSqnK6GPY+g5j1vnk+3M8ceH5P+9JeeD/KGz/5/p1emhT6LvYk2IgmN+g6yqex+dOBD9P8WNDW+4/fuqNB3ixiPj9EfHXOz9/Dnt0IykWHLfWTuS7b7HrnniGmIWsGLUZuVfDGArB89Hiw14cxteexvy1Ify0SnFPCJhM707X0IcNYxuEjoJEAu8U3ErPHAonZTr5DOXCnahWQnaTmIbvUXBqnwyC8e8PSofQ8znKJAU04ed5UhIU/usPz1MtBk9DKg7zWS2GtGmNHBkOaOdOW4DoexR6vvEgbPNe+Om7KQuKwjW5P5ScdO9xcsuvjoh3GzK2tHSnPFKBtDU8+bvzf6+hO7Hr9f1csq5DLMe/nWeumigP3+/zuaJyXgwgf/M+KfoUw2LjcU+TxMN+k1Mj7giEw+d0fv6TI7oVAwwszdcOCai1WJqVtDYmnTjNVL2IfHerqTXRv4gC5i5sA56HMHlZj17apau2lq5brq3nQtCyzpH9uBKtybkBE6tqAec5xZueDeHPkif8KQOG19hNnO/zXnuNGDOfFBF/p6mpSCFojHmerHICVT3MOIuKcLQa8fJdilClaOuC4PocK4V94v9Y6DoHz8FqKVN8WxyHDLP6sGJg6KZiaN2/fte6XkZXu/lYymLXZBWh+++52LBqzvM5ybUVQy6RCDwPutedA1ZkBp3P5Vsi4tnD7mg9vNpQxTvHmlqCQbXYGujA97KCvn1oHmhyKCJkbeYeD61lB0phrdRYlhBr1TNKzmk5kVaaGotnRMTHRsTfWLA3x71g/hNCaP3zMpBYvwlX6acN/5greFp32oc3Y8GqgEX/o8N3E96E+BMHQU4BsYBlPKX1noWdFMhfGpQIuIvEPIwLioNCsKMfRWQVIWhuNfJRw8qSnJly86Uc/OHBgMjGm+6JlYL5zYJPRTQV57O6yTFJgY3390goY+658Y6UVmRwHTwfjBnnyy3k+ygcKy4ykuJReW6XQsowV3h2KlzFq7AHxeCiPVA59ksw0ZfAUlniDtIddEvFkGmAqzz4mQgqy0AhmKdaJSTtUhm509oacBn92cai7VGM2bbceZpELEi1MhTEO65xkjcKAZwKIV0V3KLvO0rDVpRI8MG9HHfnHUP4ZrCZjGEgsJ5VTNu4iZ/e3xkWGhX6TvPHMyH8ZbER9sac55V+9Y9rlIK/Ww0oZM1AOPcUHz8DxoqHXPkTEY9adnBZtVlYLSkHGTnGux3+Wgj57Mjs2qdWq645A9uC3ofGKcNE48gx2cdMfYjv17YncVyrKW5ZisEqT1zvX43iEKvJhmtmJbXCRN3CkhRVQTEujSVwU/BP9sJ/vWTFM4djeyKvBcvFvbRkN2H5U03QNmMkJwALykRpLSgDnGJYulow2TX4M/nz+D1KIXGMdpXBquPe6I0tneIWAtDuZ7o/PUdjWBGiHfpaKM/2eg61mkky6yjxfu5WLe9tmmX8EMLGjxiR1cFfblrkkwWyoXxODMDxrCwy5dk5v/9wPOOEkjHu0nXIyONW9rx9h4SWcfuXViFmKxDXmGNkvBthCm7vnVqttuOLq6l1c6XicX9tDuXfVjKtvGmF+nhFkl2Vc965L+7BOG6yGtdUDHnxhClrYQmfMVRiJj2TkvXiOL0QhDaZ2RL3bDWrYALFgSacwJiW5bkczsmJ9vtNkLGQ4KvtbWmesCgttylrE2CNlW17jDZl0R7aLLit40N7hJsk22Bw5XD5pIGWrg2w4M9ZWWXWTGIlbjyla8TqxBw151IAS2Lgrsqg7psNGUreY9xncR1kHraGoNUMSzuDtY4h2zADzxTKODMt5Q+XUxp0xnKuPsbjOs/TtY2VBtzL/A7jqx1P5ok9XN6jUbpWNNyzyTnjj+LJMdwj605yTcWQ8J0tSVFFBp1TS/cKT0JiyhqYi8yXW0U9B3cef3KmwBkfBqDJmdZ6Bu8yXQ4pdL2Xv3jJvg4EkkntPPI5LnkmSXuM8crDtXM5HGsid48QcClYPMNUEjoCvGLTb4zAEyyV3YVWsbb1B4m/twLrExtfeZtpkymjvpug/qqmI7Lvl4KaW9m2G3ZxBcoCErDObWeNO+9hmHC5SJXNHQSfNByrteJT9hHI2b2AwJ3amdE5Z8DZdR1aMeU1G1+t8uBaepdhfxlYBTNCx/fxGO39bAPovbLuKGtYYodIV5Gfx7JpBIiO9Wg5BUsjNW/epDkZK1MIZvFHCjT1YNMb1dBLqqlPDY5Ty/geTFy+fBOpDS5ODbq0tMYrB5iMAn9LIJQohUtiIsu44Z8W3FzK1H3bI9wj7coAOgcQXD807KgnNkCAWRFr0f12g/DOOENauuYw5ZurWsd1P8FlkjUC/p4ZQqmsMyicNQICyISpLJu0+hmQidWk11ycP4u+tcpzHLsHaelzSWcspaWdE2M3T9IqD3O0dV1J27YqdR6MWAZoTyLJxcbVliuGvIE5UMZWhO+WY760VYI00aTNw+7B4OUH7YVCMnG2YouBQSB+/DDZXf+S75CGx5LrRSM+zzN33bsUWRAkpdVrKZss7zeAwG7jYjKFZCOJKZlLMmNaF5KCrMxWypz6VjC2QlOL9yQFciuEYb4QysacAjKKol21WcF4Nu3ug71QMmM8J+dJEYEynBp7rZx0PlNys712SjIVrl0o3UOKTncAGVK5T8ySmNmmbLliQFuB12rddEOwLm083wtrZjyRl1b9WTGYGL3nJc6gr8yhdLUlrF3HINvIQJXmNs4sOhf33YpJwVEPBALf8VarrWPkBGWxqmlRtbtkk6hbUQxcNe0KVJW6sZ/ZW4QZRa1/WcbP1IEoaGRQEIaEN/9+exyCcSxMwU2T/59jmYvGccQdZCi1bSyMCc/G32XiqIvAhw7xJ8fI5n+USs79jGU4t8wWkqmUpEfB+ygFisc1SGeeWhE4N+cptTdXPGNcf+v3d51WOdJvubzIA6vy9jzOYe25f5StFUPrC2ubdeXNt9fvEhTCZOYBq+RUGt0pPFjBJ9WNgrA9GNiyDwRO12bNwWEScNlIH8x8bZOjFxNUi4JepN6tYa33ksLCqsXzb/P4zyULqfZOPnd49gR+a1gRZt6jrkHw1PP1b24cOfTSs9tiLwrBPMx5lJlpBLrVScas/Exfvd+zDYb3pWJQU5D+fucmMUJmEhz/WPp0cqjmolUiNgSDKvpDrT4cpw0+HyIVg+A3JfKU4UW5cdeO2/Wc47FZc+6f5JwT62HKH57KSDqaVy+WagpBMoCFtZZmBMOSQORShXeItQaH+yTAm3UXjmvyGQ9TGRenMHHEF1o/8Dk4H91Z50z2rUjDhSvBSopg6iUF396RMpppmIQwt0rOIfOKAcc3z++uBiFdQlaFxji3YdYZtHn82Xsp8V5Kw/FyvrYxh8xSEkBO40LhmmeRAXGFcckfG421TI/N7Ll2VeK8/H+bIJGyQpuO7LYglnFIMeTx0QaMW7jCMlZqBSLVm0IF97SamXHmUSt/57hw8z1bZyduqhimltNtGpdCjyXIYJATjQxm+blkFZSTguV0TpfWMSollyi9QyyNASQqOwV5CQPPJAdcWnGHBv8hfI6wkP3Rg9WLoOde4Ate4tK6BVeScxTjy8wdCkBufc6fXNUzGLzXplYf2DwgAlXLjPTdE3LZYXWclaNWRMZbu6JPJQGrDkkbArSpCBR58cVn+qr01FTWViJqXIw552v8Ol6mtjoXxW1cglpLuIapzDbuMQKdAvJ9h4xB15PX5jhTBrXj5HPnnuJyc2+MJXUa6jXGtMrglFG7uTJombrAtcgB1grqHGwe6Bst/CKrhUyrRAqzNa7JcQnOJasGVs3azLEqTmESai7Gn44ckCZt/t4j2PQh6lUMVgqHGvFtxbFrJCzH1a/n0HP/Lk2OpWyJYf7kKgGtseB381i8IWt9stkbK9+qI902/p+QHFvHPkexSC+10qCUrFBY7dK8VVcL1MLqwCtdPixxgWHvSTT4UzSn7sJxssiNYtH7SCEZY0NHhEx1dZ5SU8kf55HGKYWoLY7PcmU5np8C8+6P33O/CZlWaj7831jWtEF273NcSuEfHni47XyeM7en4h+bsMS6PkW6kdJ32/ouBZ0FvnphYeqeiIxjEGp+93CWBlLBQqHlp3q6z0G2lYKWqbzoJSwdHFLycoe79pmkRWWCT1lXU+R9Nqi5knr2pWARus9pka3x7OZwaiJSVHzsKTjP5RaUgzmTAs+4cu/dl/YZ5PxidXsJzgumcvkwBBRqUaRW8Nn91JxvN+5h6ROm+l0pVDN/fcaxWdeEe7owuTdlyflMrmDzXmqJ4X32mYbjsfp9RkaVuWY1YfOsjEdQXFycVoAUg/R2rjFCn3KCZyzwLsDt+BQRA8q9MC7VVKSs1KVBdbh//9XGs5DB6Rb1MYywQ7Rj5NS8biudT713MVsqBrjw9B/mxdDs6XvrRQOpDIy1udCtD24pBgk/vEHQA4tB0ZSWEmuxRlBT/yNZSGiXr3nvTgnMlnyvyWTi96LlMpZmlK0JN4aAeI9LsPW37xnPP+cPYUixj+NY45WDmiECWjYbo4nQNJ9zLwAQYhR+5vIT4K87uJO4V6ZSRwlWQtuc48adEn6OqZeR93JjKaSkWDLddAwFJHsqjUjBbec7RgaaSus5MICyU4M+TelyJkvbzYooq08dmk3iUCA8OVXLle1n4Lum4rersaViaP2JaYX4KSgj370XS0raf5xBkwG/9DcuxaSRoaJj67h3zBwIOR1jKbG1Vw29mFiac53yZ56DAU+g9G7t6N6k73jN81oKwyD97/cK48p4YP1ThOk6HaeZp2DzrN0XwplwN749ey4YwpnBQSkYC61sYTWbszKLWNxt9pEVrFghJczl0gaA2xVpClZuRxlRFBTXE5cQYc0Qcy6yCj233PudUsjU8bEwzbYa6dVI5UgpmSvpKmpXUt6b7cPbee09XFdcVemKbuNUUwaXWB/PCVl2Ska4756VuaIQd1yYuCpbKobxUjotAAGmHpdDwg3ihnqIqQQO5RYvRc4xX3OPYoCAmomQrptrI8i2JKg+xv1PxdC7S5oJSNmn8JmaQNfAed27YpCJY0WbRlxWGU8paHMsGyZSINw5OnwSgoQbgZWBYoK4neOeKdccxcE6p4goH8ejkBhfhGN+nssns+TalUMqB5Y5Iaz/kpUqpZDjzzEIWccdVzG3x1IDpWtv7keR2VUEfO4Y57zbOgnny+3lxf3UbtaTx6MYfU/bmO/QmBazkbHkunIVf8iVms/K97rnmxaBbqkYMhCTOcD+rYcJ/18vjiGVcLx7UpKulnP85McwsHyfkvYewZe70u1FMcjVNmHSF7wGBn36ZXswIdNaalOPr40xdMqKO8YtxBgIX32HWnK1kAKqFaZpcadF7bNT8SgupNY6z5gDgW6F4HWM9Aa0xx4L1xTgkigykeIQeS3tM6EQeATOpT2PsfycSnE+ZuikMmg59n6GykWMlTUyeE7RasA3HdLIemEh8OsZvB6Kn+3DdlPTb+p7D5WvY+7EtRxMH3gPlttZsXltLL9zUq+Jezn3fo7Jz/Z+fityfN0rrVDzezbUM3/aFOYUVN6TzygD1eOVRQaQxQBaxZBBXKv8KV/6Kf/6FFMxiEPke9vv4f7qMfa4yVJunjIcplpvn2IXK+atFYOBlIJaufvSLqpS2Gjl3LUo6xcyvtDib1lOP8XcByDlzKqhF3nU9ifYA1n3sSa5vD9noraYPFwRqdSxByVBEGZnz3tk3G2WIM85MVUvM5YV47x6f09lk2mmST5PK/70JLSKaarl9Lm1NHNoG9u5xh6PCWWSY11s4xit4pyb6bcLem7MObTCV4rqko3hBaeyUjdv+DiDAq7Jiy+OVZCFJ2mZsmZy6z2TIdPSDmEQWKVoHdHT8oHgc+3ad0x1brwk2bxrbXLjkB5MVn5nq5mezKitoBR66zJuhcyeaoVWG3jOFhdohXd6AVpvQLsS9blWtrQtq/MZnxKUWyQiiGVpuyJwKw7S089MPERNhnF7yJOQxtIW13ARtlYMyHa8spGWfJ886dxc26DKTo38+Fw1ilYyfU2BihdLlILwvWnx8F8S0Pyd+rd40F5S2wR4ZDzIbMigFPyfys8exQB9ZryWuKTWQK431qwVMNE9j6kN0udAeatSXfu8lmKFm+d1r+Sza2mF2ZQlj7SY21XiOJOpdSWxss25UymbW2Me637MWMy9ys+Fj9/GRa4lPRZj78P43zfHEkE9F4PLBh+yc3qRniW1jABSXKN4RTWjCkcCNzfamAOFkv1hpNyN85oFxmx07/usUgSoKBDZPFxhXEPn4jNyn5cqBpO2VwD7bE6GXrfPFJQMJdo70QgU2VsqRNdUWEsxNoyvHvbgCrs0rTCkBPjfGWV+Tzmz5rjrwRzoXSm0bFpDsAcuoRhMdhtZLymAMrgEcd9+ONaWeytnAU6W0VtFEOhWEeINPYoBFJDdpQ416tqaKbfbGuRkzy0Re1DXwjqnkJd2yJ3LMevVKsazKubTCn2plMY7pc9o81yLG+ISikGARvC1J/Mg0eff6xpwUfXuMdAivmKjk2sqhi0tNm4+q4Yepc1Fp/GgwqlTvue1OLbcp6SW7lv9kGFR50b3F0mvLNZl66wksLymytAfGtxXajiWrJzQ67/MLK2tEKPptQxZlVomcD30Xl8vOQfS/cNYslrM/Y2L4sGxtWIgDE34JQ3z7gltgFnG1+BY6u4aaISngK6X125aDWw9LpM2FpDfKUNKPOhS51AUu2PrwW97TPGF4rno/EgAXiM4uVWMIeE6GFfRngN3neC+jpdburxasqUKMhvHqm5pvU1R3DRbKwaTTApp8Tw04MrA9rm0gqyHLd000oAzg6sXsSj7dPTsIrcGno2unUXxoNlSMWjJy0+bOzIVz0UK5DUCm1sqhcSK4VQfnGNYNWh/vEawfy7ZVkWuvb26nzz3g0Vxr2ypGNQbLKlduFdkZ3En9XRsXeKCmmobsjY6aH7zwoNKS7bZvB3hknacztmpLzPgTt2v3LVOwZNU6HdZeO7J0pVdUVyVrRSD47KKBfKK58eqQSC6h0tY/r2IDagQn9rfdi6E9esP2z3aeQuSGHK/h4wFTMUhvIcyyIrdtgFc2zCNcqE8slDJKuWZzcYyRfGg2UoxKBKTs38tX/HeEYTWIuTc+7M0gHzKgl4DffKXrhr0obHrlx3w1BRkC5MkVz/jDrq5g1ZWtuf1qo1oW7VTKqk8bFT/VxZs4VkUd8dWioELyWYWxWHco3Ora8cdLfeIIjfdaHOjkiX8mWH/37xPxqtVQbZ9bjvopouJ8hzv7gdK2KrBMbxHzcT7DRvV2OilKIqBLRSDYLPaBcHn4jB86Oe2417iRlqyZ8K52KKxZxOUKd4kIj4rIt55UAhWBYS8e0FJZDwhXUw5pimB1pXk71YNlIkV7SdFxEeU+6gonp+limHq85ra9Wyg/hB5yoGN0Q+xRDFcEm0QPn7FfWmlPDvesyPiHYcePAQ8JdHuFJj9j6weWtcRV5L368n0McMew7mhe1EUI5b2ShoHAFlwfOc2Br82qnC5MzS+0+BNV1LZJ1wIrEkKrKevz5rYyFyQ3l4Nl+gRdIkYQ/JFEfGpEfGuK94wmW6fHBEfPRxboNseHdxXrdLM1YPnrGBO3YjtWQW1z43rFMWDY6liGGMPBC2UL40NaGymozU2q1JWjNcxC5vQ4O6S+aLeQpqkAqdzWngvxf0Xa7An9NR+sbdKWu5/MSJec+EGTVNQ6O8+vKB2wp4aqq8ZK9xLAtBWGtxGRVGcwdqKQfsL1c6XwB4NgpyfOSiDQ7R7CrcWM1eDF4FsX+ePGwSK3dZYlipwbdayNW85WL9zFMMSi5+S3GK7xClSIRPYHzbc2y03vclW6XthyXMqiquzNMbQQohKUc1Uwa3gonjjwRX0Xo1SYCVyE4yvKYuNuBdy/+nxnrT5Gf5q+0pLYbTykbWiTfaWvXukZr7phVwc1xBYnz9swnP3m5sUxb2wpmJQtMUdswX2aNWrnyX/FhHxhYObiAWcL0Kd8DkmxKf80MjPUCxpVXNNfGTEo6wYP5d0Dj3FUxdsAHQLyP4RR3lIXEMJF8UqrKUYcpe2tSudCXppjx8cEU8fXEcZpPUzVwHjTbfnusgogqyohe9rjyUO8f0R8QGDQrKR+BZBYgVvrzfzifZmJl0yXXWMuoJ3i4gvmXmN90QpiOLmWEsxyMl/w5Wvnv+fW4e7SIqhzBOCmnVP8Hs5fy8Cnisprf25wpsiyGpZjCdxm/L4DUPnzfdd2CjuEGINL33iHvYqBVyiV1LLeGzZa1cl81etPE72SjuWSjkUN8VaikE2z5pbbxIiHxsRHxgRX9cUMRHUbZyAkvAi4LmS0tqfMxEV4k3FI6agdLyXcpKCScB9+cpP2gY+7uOWzLkvazHl0pM9pg7hC9b6kh2TY+uS97woVmGuy+UYUlS1K16Lbx9cRnLV02In9PNcrQZMOoLHpMsWB60gOrbRe/KTzQlnJe14pZHH8f25OlET8WVD8dZzIuLN17rwIQj9lc1+uVP0rhqu5UriqrMqo1zdR7EbmUr6H4lJcaMVRbEj1lgx2KVtrRRVKZufPTRQI7hTUHMR+d2LgEslQEhObVk5J4so+/DDiuOU+ylXJyDkvn5oD72m9auViOrcrVjjec8lvytddVmhTMHL9HpGRHzKgn2ii6LYiKWCQoGYbRDXyPcnmD80Ij5hyDhqhXsbEO61mMc45qljHfo7IUex2JiGu0uW1Boo3JK6esj9sOR5ZeX3pTiknFMBC0jL9nqnoVX3nvjRofZCp9gesskfckWLNVboRbE5SwQNVAmv1XNGJ03Faq2LZ89QLAQ45aDeQZHcGghCP2l0IN9DEWU8pYd2P4K9kAkGNsjRZvs7r3xinunnDkkGz4qI7+08H88r6zbmrF6LYlcsVQxSLMdCrAedLgV1BZ1vBYLaioIQUIUtHZOluRQ+d/UayL4+rcusTa89B9bqOK13D7g2CkHl+XsMXU+/5wonpu+SDq6yzhRRWhVm59ZzSUU+Zo/3vyiejyVLW6uFNbZC1NvoQ04EXPdIrhg05uNH/5bhfnzOCidLyVCWU9XCvcIKl2qJMYc2QcB5CeTL9PrWobeSHkvak2zZe4tbS58qK9WvGDXjs5o5FXc6hOuZatZ3ynVZFLtgiWKwafrLLrwKnU/f+4YbyJnouT8AIc4NoZPney68LwL6TxtaSbRwS6gC74GLbk/upENV6FKCs2uq+/nywzao9sn2+1JUsHMR2eNBbYrVHiiqDJBDOrNXL+kSLWVQ3BxLFIOeSCqBCRuBTYIxd8jyO0v6ECaLz9jQRXomWFhTFvJeyTRMpIuANW8je6upJ5448Uy7JYzcK240LcEzNfZFJz5PaH5eRHxbk6E11SSQizBXB2mZUyg/sLObmec59dwpQULbSzsU91Qjvpcb+mRpm+4eSXx44SHI6zk4lvFlBeKeynRz3dmB1fH8uy1eTPJe+m41F7rDyjqj/DNZIQsqPb9Mwc0eXbnDnlRcn0cphuLmeMJjjy0etyZH+sBTsJl0rctj6ktM6kM++Tl1CHshzzUVG8GRVdnHyGyV9GUTPoQ55Uqg2W7yJyYOkMLoHJybc5oShrdI3mvKWWYcIyVjPhnspUSR+z2f49/PGEGvK2mKWxrTxQNniWJoBzqh006iLECbwznv3Rt5D/Ia3Iesd5gT2M/2Hu7d+B4Wz0v1XGy9rEj7nNrfS/AXd8MSxVAURVHcIXOs2qIoiuIBUYqhKIqieBylGIqiKIpSDEVRFMVhasVQFEVR1IqhKIqiqBVDURRFMZNyJRVFURSPoxRDURRFUYqhKIqiOEytGIqiKIpaMRRFURSH+f8as6YF6ycA+AAAAABJRU5ErkJggg==">
+<div class="hd"></div>
+<div class="ht">
+<h1>Зорилтот хуримтлалын хүү тооцоолуур</h1>
+<p id="sub">Дүрмийн дагуу амласан хугацаа болон хугацаанаас хэтэрсэн хоногийн хүүг тусад нь бодно.</p>
+</div>
+<div class="kpi">
+<div><span>Нийт олгох хүү</span><b id="kT">–</b></div>
+<div><span>Бодит жилийн өгөөж</span><b id="kY">–</b></div>
+<div><span>Хадгалсан хоног</span><b id="kD">–</b></div>
+</div>
+</header>
+
+<style>
+.ctl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 20px;align-items:start;position:relative;z-index:1;margin-bottom:20px}
+.ctl label{display:block;font-size:14px;color:var(--mut);margin-bottom:6px}
+.ctl input{width:100%;height:48px;padding:0 14px;font-size:18px;font-weight:600;background:var(--pan2);border:1px solid var(--line);border-radius:12px}
+.ctl small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.rng{grid-column:1/-1;display:flex;align-items:center;gap:14px}.rng input{flex:1;height:44px;padding:0;accent-color:#2FC48F;background:none;border:0}.rng span{color:var(--mut);font-size:14px;white-space:nowrap}
+.pre{display:flex;flex-wrap:wrap;gap:8px;align-items:center;grid-column:1/-1}.pre>span{color:var(--mut);font-size:14px}#pre{display:contents}
+.pre button{min-height:44px;padding:0 14px;border-radius:999px;background:transparent;border:1px solid var(--line);color:var(--soft);cursor:pointer;font-size:14px}
+.pre button:hover,.pre button.on{border-color:var(--grn);color:var(--ink);background:var(--grnD)}
+@media(max-width:800px){.ctl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pan ctl" aria-label="Оролт">
+<div><label for="amt">Үндсэн дүн (₮)</label><input id="amt" inputmode="numeric" value="1,000,000"></div>
+<div><label for="T">Зорилтот хугацаа (хоног)</label><input id="T" type="number" min="7" max="730" value="7"><small>7–730 хоног</small></div>
+<div><label for="D">Цуцалсан хоног</label><input id="D" type="number" min="1" max="730" value="30"><small id="dHint">Данс нээснээс хойш хэд дэх хоног</small></div>
+<div class="rng"><input id="Dr" type="range" min="1" max="180" value="30" aria-label="Цуцалсан хоногийг гулсуулж сонгох"><span id="DrL">1–180</span></div>
+<div class="pre"><span>Жишээ:</span><div id="pre"></div></div>
+</section>
+
+<style>
+.tl{position:relative;z-index:1;padding:28px 24px 24px}
+.heads{display:flex;gap:8px;margin-bottom:14px}
+.heads div{text-align:center;font-family:Manrope,Arial,sans-serif;font-weight:700;font-size:clamp(15px,1.8vw,20px);line-height:1.25}
+.track{display:flex;gap:6px;height:56px}
+.seg{display:flex;align-items:center;justify-content:center;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:clamp(13px,1.6vw,18px);color:#06110D;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%,12px 50%);padding:0 24px;white-space:nowrap;overflow:hidden;transition:flex-basis .35s}
+.seg:first-child{clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%)}
+.seg.g{background:linear-gradient(90deg,#1E9E73,var(--grn))}
+.seg.o{background:linear-gradient(90deg,#C97A18,var(--org));color:#1A1206}
+.ticks{position:relative;height:28px;margin-top:8px;color:var(--mut);font-family:Manrope,Arial,sans-serif;font-weight:700}
+.ticks span{position:absolute;transform:translateX(-50%)}.ticks span:first-child{transform:none}.ticks span:last-child{transform:translateX(-100%)}
+.calcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+.cc{border-radius:16px;padding:18px 20px;border:1.5px solid}
+.cc.g{background:var(--grnD);border-color:#1E7E5F}.cc.o{background:var(--orgD);border-color:#8A5A18}
+.cc .tag{display:inline-block;font-family:Manrope,Arial,sans-serif;font-weight:800;padding:4px 12px;border-radius:10px;margin-bottom:10px}
+.cc.g .tag{background:#145A44;color:#B9F5DD}.cc.o .tag{background:#6B4512;color:#FFE2B5}
+.cc h3{font-size:18px;margin-bottom:6px}
+.cc p{margin:0;color:var(--soft);font-size:17px;overflow-wrap:anywhere}
+.cc p b{color:var(--ink);padding:2px 8px;border-radius:8px}
+.cc.g p b{background:#16604A}.cc.o p b{background:#6B4512}
+@media(max-width:640px){.pre{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px}.pre button{flex:none}.heads div::before{content:'';display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:8px;vertical-align:1px}.heads .g::before{background:var(--grn)}.heads .o::before{background:var(--org)}.heads{flex-direction:column;gap:4px}.heads div{flex:none!important;text-align:left;font-size:15px}.seg{padding:0 18px;font-size:13px}.tl{padding:20px 16px}}
+.tot{margin:20px auto 0;max-width:820px;text-align:center;background:var(--pan2);border:1px solid var(--line);border-radius:18px;padding:20px}
+.tot h2{font-size:clamp(20px,2.6vw,30px);font-weight:800}
+.tot h2 b{display:inline-block;background:var(--grn);color:#06110D;padding:2px 12px;border-radius:10px;margin-left:4px}
+.tot p{margin:8px 0 0;color:var(--soft)}
+.note{margin:16px auto 0;max-width:820px;display:flex;gap:12px;align-items:flex-start;padding:14px 18px;border-radius:16px;background:#2A2410;border:1px solid #7A6420;color:#F5E6B8}
+.note i{flex:none;width:26px;height:26px;border-radius:50%;background:var(--warn);color:#2A2410;font-style:normal;font-weight:800;display:grid;place-items:center}
+.note[hidden]{display:none}
+</style>
+<section class="pan tl" aria-live="polite">
+<div class="heads" id="heads"></div>
+<div class="track" id="track"></div>
+<div class="ticks" id="ticks"></div>
+<div class="calcs" id="calcs"></div>
+<div class="tot"><h2 id="tot">–</h2><p id="cmp"></p></div>
+<div class="note" id="note" hidden><i>!</i><div id="noteT"></div></div>
+</section>
+
+<style>
+.low{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:20px;position:relative;z-index:1;align-items:start}
+@media(max-width:860px){.low{grid-template-columns:minmax(0,1fr)}}
+.low h3{font-size:18px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th{text-align:left;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line);background:var(--pan2)}
+td{padding:6px 10px;border-bottom:1px solid #1A2533}
+tr.on td{background:var(--grnD)}
+td input{width:92px;height:40px;padding:0 10px;background:var(--pan2);border:1px solid var(--line);border-radius:10px;font-size:16px}
+.pen{display:flex;align-items:center;gap:10px;margin-top:14px;color:var(--soft)}
+.pen input{width:92px;height:40px;padding:0 10px;background:var(--orgD);border:1px solid #8A5A18;border-radius:10px;font-size:16px}
+summary{display:flex;justify-content:space-between;align-items:center;cursor:pointer;list-style:none;min-height:44px}summary::-webkit-details-marker{display:none}summary h3{margin:0}summary span{color:var(--grn);font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 14px}details[open] summary{margin-bottom:12px}details[open] summary span{color:var(--mut)}
+ol{margin:0;padding-left:20px;color:var(--soft)}ol li{margin-bottom:8px}ol b{color:var(--ink)}
+.fine{color:var(--mut);font-size:13px;margin-top:12px}
+.rst{margin-top:12px;min-height:40px;padding:0 14px;border-radius:10px;background:transparent;border:1px solid var(--line);color:var(--soft);cursor:pointer}
+</style>
+<div class="low">
+<section class="pan">
+<details id="mxd"><summary><h3>Хүүний матриц ба торгуулийн хүү</h3><span>Засах</span></summary>
+<table><thead><tr><th>Доод</th><th>Дээд</th><th>Хүү</th></tr></thead><tbody id="mx"></tbody></table>
+<div class="pen"><label for="pen">Торгуулийн хүү (жилийн, %)</label><input id="pen" type="number" step="0.1" value="2.4"></div>
+<button class="rst" id="rst" type="button">Анхны утга руу буцаах</button>
+<p class="fine">7–30 ба 31–90 хоногийн хүү санал болгож буй утга (13%, 14%), эцсийн хүүг ALCO батална.</p>
+</details>
+</section>
+<section class="pan">
+<h3>Тооцох дүрэм</h3>
+<ol>
+<li><b>Амласан хугацаа (1–T хоног):</b> матрицаас T-д харгалзах хүүгээр бодно.</li>
+<li><b>Хугацаанаас хэтэрсэн хоног (T+1–D):</b> торгуулийн хүү 2.4%-аар бодно.</li>
+<li><b>Хугацаанаас өмнө цуцалбал (D &lt; T):</b> бүх хоногийг 2.4%-аар бодно.</li>
+<li><b>180 хоног хүртэлх данс:</b> аппаас цуцлах товчтой, цуцлаагүй бол 180 дахь хоногт автоматаар хаагдана.</li>
+<li><b>181–730 хоногийн данс:</b> аппад цуцлах товчгүй (салбараар), хугацаандаа автоматаар хаагдана.</li>
+</ol>
+<p class="fine">Хүү = Үндсэн дүн × Жилийн хүү × Хоног / 365 (Actual/365 Fixed). Хүүний орлогын албан татвараас өмнөх дүн.</p>
+</section>
+</div>
+</div>
+
+<script>
+{
+const DEF=[[7,30,13],[31,90,14],[91,180,15],[181,270,16],[271,365,18],[366,450,18.3],[451,540,18.5],[541,630,19],[631,730,20]];
+const PRE=[['Хугацаанаас өмнө цуцлах (90 хоног, 20 дахь хоногт)',90,20],['Хугацаандаа цуцлах (30 хоног)',30,30],['Хугацаа дууссаны дараа, 180 хоног дотор (7 хоног, 30 дахь хоногт)',7,30],['180 дахь хоногт автоматаар хаагдах (30 хоногийн данс)',30,180],['181+ данс, хугацаанаас өмнө салбараар (365 хоног, 200 дахь хоногт)',365,200],['181+ данс, хугацаандаа автоматаар хаагдах (365 хоног)',365,365]];
+const $=i=>document.getElementById(i);
+const mx=$('mx');
+mx.innerHTML=DEF.map((r,i)=>`<tr id="row${i}"><td>${r[0]}</td><td>${r[1]}</td><td><input id="r${i}" type="number" step="0.1" value="${r[2]}" aria-label="${r[0]}–${r[1]} хоногийн хүү"> %</td></tr>`).join('');
+$('pre').innerHTML=PRE.map((p,i)=>`<button type="button" data-i="${i}">${p[0]}</button>`).join('');
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+const pct=n=>(+n).toFixed(1).replace(/\.0$/,'.0')+'%';
+const num=s=>+String(s).replace(/[^\d.]/g,'')||0;
+const rate=d=>{const i=DEF.findIndex(r=>d>=r[0]&&d<=r[1]);return i<0?null:{i,v:num($('r'+i).value)}};
+const int=(a,r,d)=>a*r/100*d/365;
+
+function calc(){
+  const A=num($('amt').value);
+  let T=Math.min(730,Math.max(7,Math.round(num($('T').value))||7));
+  let D=Math.max(1,Math.round(num($('D').value))||1);
+  const P=num($('pen').value);
+  const notes=[];
+  if(T<=180&&D>180){D=180;notes.push('180 хоног хүртэлх данс цуцлаагүй бол 180 дахь хоногт автоматаар хаагдана, тиймээс 180 хоногоор бодлоо.')}
+  if(T>180&&D>T){D=T;notes.push('181-ээс дээш хоногийн данс хугацаандаа автоматаар хаагддаг тул хэтэрсэн хоног үүсэхгүй.')}
+  const segs=[];
+  const m=rate(T);
+  if(D<T){
+    segs.push({c:'o',h:`Хугацаанаас өмнө цуцалсан<br>(1–${D} хоног)`,l:`1–${D} хоног (${D} хоног)`,tag:`Торгуулийн хүү: ${pct(P)}`,t:'Хугацаанаас өмнө цуцалсан тул торгуулийн хүүгээр:',r:P,d:D});
+    notes.push(`Зорилтот хугацаанаасаа (${T} хоног) өмнө цуцалсан тул бүх хоногийг ${pct(P)}-иар бодлоо.`+(T>180?' Энэ дансыг аппаас биш, салбараар цуцална.':''));
+  }else{
+    segs.push({c:'g',h:`Амласан зорилтот хугацаа<br>(1–${T} хоног)`,l:`1–${T} хоног (${T} хоног)`,tag:`Хүү: ${pct(m.v)}`,t:'Батлагдсан матрицын дагуух хүүгээр:',r:m.v,d:T});
+    if(D>T)segs.push({c:'o',h:`Хугацаанаас хэтэрсэн хоног<br>(${T+1}–${D} дахь хоног)`,l:`${T+1}–${D} дахь хоног (${D-T} хоног)`,tag:`Торгуулийн хүү: ${pct(P)}`,t:'Торгуулийн хүүгээр бодно:',r:P,d:D-T});
+    if(D===T)notes.push('Хугацаандаа цуцалсан тул торгууль байхгүй, матрицын хүүгээ бүтэн авна.');
+  }
+  segs.forEach(s=>s.x=int(A,s.r,s.d));
+  const tot=segs.reduce((a,s)=>a+s.x,0);
+  $('kD').textContent=D+' хоног';$('kT').textContent=fmt(tot)+'₮';$('kY').textContent=A&&D?(tot/A*365/D*100).toFixed(2)+'%':'–';
+  const sm=innerWidth<640,mw=D*(sm?.32:.18);
+  const dr=$('Dr');dr.max=T<=180?180:T;dr.value=D;$('DrL').textContent='1–'+dr.max+' хоног';
+  document.querySelectorAll('#pre button').forEach(b=>{const p=PRE[b.dataset.i];b.classList.toggle('on',p[1]===T&&p[2]===D)});
+  $('heads').innerHTML=segs.map(s=>`<div class="${s.c}" style="flex:${s.d} 1 0">${segs.indexOf(s)+1}. ${s.h}</div>`).join('');
+  $('track').innerHTML=segs.map(s=>`<div class="seg ${s.c}" style="flex:${Math.max(s.d,mw)} 1 0"><span>${sm?s.d+' хоног':s.l}</span></div>`).join('');
+  const tk=[1];if(segs.length>1)tk.push(T+1);tk.push(D);
+  const w0=Math.max(segs[0].d,mw),w1=segs[1]?Math.max(segs[1].d,mw):0;
+  $('ticks').innerHTML=[...new Set(tk)].map((t,i,a)=>`<span style="left:${i===0?0:i===a.length-1?100:w0/(w0+w1)*100}%">${t}</span>`).join('');
+  $('calcs').innerHTML=segs.map(s=>`<div class="cc ${s.c}"><span class="tag">${s.tag}</span><h3>${s.t}</h3><p>${fmt(A)}₮ × ${pct(s.r)} × ${s.d} / 365 = <b>${fmt(s.x)}₮</b></p></div>`).join('');
+  $('tot').innerHTML=`Нийт олгох хүү: ${segs.length>1?segs.map(s=>fmt(s.x)+'₮').join(' + ')+' = ':''}<b>${fmt(tot)}₮</b>`;
+  const md=rate(D);
+  $('cmp').textContent=D>T&&md?`Хэрэв ${D} хоногийг бүхэлд нь ${pct(md.v)}-иар бодвол ${fmt(int(A,md.v,D))}₮ байх байсан.`:D<T&&m?`Хугацаандаа (${T} хоног) хадгалсан бол ${fmt(int(A,m.v,T))}₮ авах байсан.`:'';
+  $('note').hidden=!notes.length;$('noteT').textContent=notes.join(' ');
+  DEF.forEach((r,i)=>$('row'+i).classList.toggle('on',m&&m.i===i));
+  $('dHint').textContent=T<=180?'Хамгийн ихдээ 180 хоног':'Хамгийн ихдээ '+T+' хоног';
+}
+document.addEventListener('input',e=>{if(e.target.id==='amt'){const v=num(e.target.value);e.target.value=v?v.toLocaleString('en-US'):''}calc()});
+$('pre').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const p=PRE[b.dataset.i];$('T').value=p[1];$('D').value=p[2];calc()});
+$('rst').addEventListener('click',()=>{DEF.forEach((r,i)=>$('r'+i).value=r[2]);$('pen').value=2.4;calc()});
+$('Dr').addEventListener('input',e=>{$('D').value=e.target.value;calc()});
+for(const id of['T','D'])$(id).addEventListener('change',()=>{const T=Math.min(730,Math.max(7,Math.round(num($('T').value))||7));$('T').value=T;let D=Math.max(1,Math.round(num($('D').value))||1);D=Math.min(D,T<=180?180:T);$('D').value=D;calc()});
+addEventListener('resize',calc);
+calc();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
